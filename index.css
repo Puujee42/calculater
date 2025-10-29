@@ -1,0 +1,33 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+input{
+    border: 1px solid blue;
+    border-radius: 2em;
+    margin: 20px auto;
+    display: block;
+}
+.buttons{
+    display: flex;
+    justify-content: center;
+}
+button{
+    display: flex;
+    flex-direction: row;
+    margin: 20px;
+    padding: 10px;
+    border-radius: 2em;
+    border: 1px solid red;
+    color: white;
+    background-color: black;
+    cursor: pointer;
+}
+.calculate{
+    display: block;
+    margin: 20px auto;
+}
+p{
+    text-align: center;
+}
